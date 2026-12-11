@@ -177,8 +177,8 @@
 ###
 
 <div align="center">
-  <a href="https://open.spotify.com/user/jario">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=jario&count=5&unique=false" alt="Spotify recently played"  />
+  <a href="https://open.spotify.com/user/jarioswami">
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=jarioswami&count=5&unique=false" alt="Spotify recently played"  />
   </a>
 </div>
 
