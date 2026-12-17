@@ -177,9 +177,11 @@
 ###
 
 <div align="center">
-  <a href="https://open.spotify.com/user/jarioswami">
+  <!-- a href="https://open.spotify.com/user/jarioswami">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=jarioswami&count=5&unique=false" alt="Spotify recently played"  />
-  </a>
+</a -->
+  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=jarioswami&theme=spotify)
+  
 </div>
 
 ###
